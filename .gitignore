@@ -1,0 +1,10 @@
+# Python
+.venv/
+__pycache__/
+
+# AgentCore deploy state (contains AWS account ID and role ARNs)
+.bedrock_agentcore/
+.bedrock_agentcore.yaml
+
+# macOS
+.DS_Store
