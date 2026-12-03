@@ -1,0 +1,19 @@
+$ agentcore invoke '{"prompt": "I am a Gold member with 4250 points. Calculate my discount on a $150 standard order.", "customer_id": "CUST-123", "session_id": "t5"}'
+
+Response:
+As a **Gold** member with **4,250 points**, your discount breakdown on the 
+**$150 standard order** is as follows:
+
+- **Points redeemed:** 4,000 points  
+- **Points discount:** **$40.00**  
+- **Subtotal after points:** $110.00  
+- **Gold tier discount:** **10% ($11.00)**  
+- **Final total:** **$99.00**  
+- **Total savings:** **$51.00**  
+- **Points earned from this purchase:** 99 points  
+- **Remaining points:** 250 points  
+
+Your new points balance after this purchase will be **349 points**.
+
+--- Tool calls for this request (from CloudWatch runtime logs) ---
+2026-12-03T04:02:37Z  Tool #1: calculate_loyalty_discount   (AgentCore Code Interpreter)

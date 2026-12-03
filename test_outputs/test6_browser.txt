@@ -1,0 +1,8 @@
+$ agentcore invoke '{"prompt": "Go to https://www.udacity.com and tell me the page title.", "customer_id": "CUST-123", "session_id": "t6"}'
+
+Response:
+The page title of https://www.udacity.com is: **"Learn the Latest Tech Skills; 
+Advance Your Career | Udacity"**
+
+--- Tool calls for this request (from CloudWatch runtime logs) ---
+2026-12-03T04:05:46Z to 04:06:03Z  Tool #1-#5: browser   (AgentCore Browser: init session, navigate, read title)

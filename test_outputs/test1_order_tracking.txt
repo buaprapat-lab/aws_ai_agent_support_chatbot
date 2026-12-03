@@ -1,0 +1,18 @@
+$ agentcore invoke '{"prompt": "Can you track order ORD-001?", "customer_id": "CUST-123", "session_id": "t1"}'
+
+Response:
+I've successfully tracked your order ORD-001. Here are the details:
+
+**Order Status:** SHIPPED
+**Items:**
+- Wireless Headphones Pro (1 x $89.99)
+**Total:** $89.99
+**Tracking Number:** TRK987654321
+**Carrier:** UPS
+**Estimated Delivery:** December 5, 2026
+
+Your order is currently on its way and expected to be delivered by December 5th.
+Would you like any additional information about this order?
+
+--- Tool calls for this request (from CloudWatch runtime logs) ---
+2026-12-03T04:02:27Z  Tool #1: order-tracker___get_order   (API Gateway target)

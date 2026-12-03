@@ -1,0 +1,17 @@
+$ agentcore invoke '{"prompt": "What are the benefits of the Platinum loyalty tier?", "customer_id": "CUST-123", "session_id": "t3"}'
+
+Response:
+As a Platinum loyalty member, you enjoy these exclusive benefits:
+
+**Platinum Tier Benefits:**
+- **Free same-day shipping** on eligible orders
+- **15% discount** on purchases (higher than Gold's 10%)
+- **Priority customer support** for faster assistance
+
+These benefits are available once you reach 5000 or more loyalty points, which 
+gives you the highest tier status in our rewards program. The 15% discount can 
+be applied to your purchases when you redeem your points, and you'll get 
+priority handling for any customer service needs.
+
+--- Tool calls for this request (from CloudWatch runtime logs) ---
+2026-12-03T04:29:18Z  Tool #1: search_knowledge_base

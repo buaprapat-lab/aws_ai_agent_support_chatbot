@@ -1,0 +1,17 @@
+$ agentcore invoke '{"prompt": "I want to return my Kindle Paperwhite (ORD-002). Please initiate a refund.", "customer_id": "CUST-123", "session_id": "t2"}'
+
+Response:
+Your refund for the Kindle Paperwhite (order ID ORD-002) has been successfully 
+processed! Here are the details:
+
+**Refund ID:** REF-K3QZAFST  
+**Status:** APPROVED  
+**Refund amount:** $139.99  
+**Timeline:** The credit should appear in your account within 3-5 business days.
+
+A prepaid return shipping label will be generated shortly. Would you like me to 
+get that for you now, or is there anything else you need assistance with today?
+
+--- Tool calls for this request (from CloudWatch runtime logs) ---
+2026-12-03T04:07:42Z  Tool #1: order-tracker___get_order          (API Gateway target)
+2026-12-03T04:07:43Z  Tool #2: refund-processor___initiate_refund  (Lambda target)

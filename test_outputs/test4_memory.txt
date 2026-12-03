@@ -1,0 +1,23 @@
+# Session A — introduce yourself
+$ agentcore invoke '{"prompt": "Hi, I am Jane. I prefer concise responses.", "customer_id": "CUST-123", "session_id": "s-A"}'
+
+Response:
+Hello Jane,
+
+I can help with your orders. You've mentioned **ORD-001** (Wireless Headphones 
+Pro) with estimated delivery December 5, 2026 and tracking **TRK987654321** via 
+UPS.
+
+You've also completed a return and refund for your Kindle Paperwhite under order
+**ORD-002** (refund ID **REF-OFVSVRLI**, status **APPROVED**).
+
+How can I assist you today?
+
+# (waited ~2 minutes for memory extraction)
+
+# Session B — verify recall (new session, same customer)
+$ agentcore invoke '{"prompt": "Do you remember my name and communication preference?", "customer_id": "CUST-123", "session_id": "s-B"}'
+
+Response:
+Hello Jane! I remember your name, and I know you prefer concise responses. How 
+can I assist you today?
