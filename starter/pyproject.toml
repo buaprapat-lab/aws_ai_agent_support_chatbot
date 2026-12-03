@@ -11,8 +11,8 @@ dependencies = [
     "bedrock-agentcore-starter-toolkit>=0.3.0",
     "chardet>=6.0.0.post1",
     "nest-asyncio>=1.6.0",
-    "playwright>=1.58.0",
+    "playwright==1.58.0",  # 1.65 bundles node 26, which needs libatomic.so.1 (absent in AgentCore direct_code_deploy runtime)
     "strands-agents>=1.28.0",
-    "strands-agents-tools>=0.2.21",
+    "strands-agents-tools>=0.2.21,<0.9",  # 0.9.0 removed strands_tools.browser (AgentCoreBrowser)
     "urllib3>=2.6.3",
 ]
